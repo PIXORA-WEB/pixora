@@ -67,9 +67,10 @@
   </script>
 </head>
 
-<body>
+<body class="studio-page">
+  <a class="studio-skip-link" href="#main">Skip to content</a>
 
-<header class="header" id="top">
+<header class="header studio-header" id="top">
   <a href="/" class="brand" aria-label="Go to PIXORA homepage">
     <img src="https://images.pixora.es/images/pixora-logo.png" alt="PIXORA logo" class="logo-img" />
   </a>
@@ -80,7 +81,7 @@
     <span></span>
   </button>
 
-  <nav class="nav" id="navMenu">
+  <nav class="nav" id="navMenu" aria-label="Main navigation">
     <a href="/#apps">Apps</a>
     <a href="/budget/">Budget</a>
     <a href="/track/">Track</a>
@@ -89,7 +90,7 @@
   </nav>
 </header>
 
-<main class="legal-page">
+<main class="legal-page" id="main" tabindex="-1">
   <div class="legal-container">
 
     <div class="tag">Legal</div>
