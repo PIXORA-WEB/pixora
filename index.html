@@ -4,22 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>PIXORA | Budget, Track & Play Apps</title>
+  <title>PIXORA — Apps for everyday life</title>
   <meta
     name="description"
     content="PIXORA builds Budget, Track and Play: personal budgeting, business finance tracking and family creativity apps in one ecosystem."
   />
   <link rel="canonical" href="https://pixora.es/" />
 
-  <meta property="og:title" content="PIXORA | Budget, Track & Play Apps" />
-  <meta property="og:description" content="Focused apps for personal budgeting, business finance tracking and family creativity." />
+  <meta property="og:title" content="PIXORA — Apps for everyday life" />
+  <meta property="og:description" content="An independent app studio building Budget, Track and Play." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://pixora.es/" />
   <meta property="og:image" content="https://pixora.es/images/pixora-preview.png" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="PIXORA | Budget, Track & Play Apps" />
-  <meta name="twitter:description" content="Focused apps for personal budgeting, business finance tracking and family creativity." />
+  <meta name="twitter:description" content="An independent app studio building Budget, Track and Play." />
   <meta name="twitter:image" content="https://pixora.es/images/pixora-preview.png" />
 
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
@@ -63,8 +63,9 @@
   </script>
 </head>
 
-<body class="home-page">
-  <header class="header" id="top">
+<body class="home-page studio-page studio-showcase">
+  <a class="studio-skip-link" href="#main">Skip to content</a>
+  <header class="header studio-header" id="top">
     <a href="/" class="brand" aria-label="Go to PIXORA homepage">
       <img src="https://images.pixora.es/images/pixora-logo.png" alt="PIXORA logo" class="logo-img" />
     </a>
@@ -75,7 +76,7 @@
       <span></span>
     </button>
 
-    <nav class="nav" id="navMenu">
+    <nav class="nav" id="navMenu" aria-label="Main navigation">
       <a href="#apps">Apps</a>
       <a href="/budget/">Budget</a>
       <a href="/track/">Track</a>
@@ -84,84 +85,72 @@
     </nav>
   </header>
 
-  <main>
-    <section class="hero-section" data-hero-section>
-      <div class="hero-copy">
-        <h1>PIXORA apps for money, business and creative play.</h1>
-        <p>
-          Personal budgeting, business finance tracking and family-friendly creative activities, each built around a clear everyday outcome.
-        </p>
-        <div class="hero-actions">
-          <a class="btn-gradient" href="#apps">Explore the apps</a>
-        </div>
+  <main class="studio-content" id="main" tabindex="-1">
+    <section class="studio-wrap studio-home-hero" aria-labelledby="hero-title">
+      <div class="studio-home-intro">
+        <p class="studio-eyebrow">Independent apps by Craig</p>
+        <h1 id="hero-title">Apps for everyday life.</h1>
+        <p class="studio-lede">Plan your spending, keep up with small-business cash, or make something colourful.</p>
+        <a class="studio-hero-link" href="#apps">Explore the apps <span aria-hidden="true">↗</span></a>
       </div>
-
-      <div class="hero-phone-stage" data-hero-phones aria-label="PIXORA app previews"></div>
-    </section>
-
-    <section id="apps" class="apple-apps-section">
-      <div class="pricing-inner">
-        <div class="pricing-head">
-          <div class="tag">Featured Apps</div>
-          <h2>Three focused PIXORA apps, each built for a clear result.</h2>
-          <p>
-            Understand personal money, stay close to business performance, or give families a creative place to play.
-          </p>
+      <div class="studio-hero-preview studio-theme-budget" data-hero-preview>
+        <div class="studio-hero-stage">
+          <button type="button" class="studio-phone studio-showcase-phone studio-hero-phone studio-zoom" data-screenshot-src="/images/screenshots/2026-12-12/PIXORA-Budget-2.18-29-Plan-Details-web.png" data-screenshot-caption="Budget plan transactions and money Remaining" aria-label="Enlarge Budget plan transactions and money Remaining">
+            <img id="hero-screen" class="studio-phone-screen" src="/images/screenshots/2026-12-12/PIXORA-Budget-2.18-29-Plan-Details-web.png" alt="Budget plan transactions and money Remaining" width="1080" height="2270" fetchpriority="high">
+          </button>
         </div>
-      </div>
-
-      <div class="app-card-list" data-app-card-list></div>
-    </section>
-
-    <section id="about" class="about app-about-section">
-      <div class="pricing-inner">
-        <div class="pricing-head">
-          <div class="tag">WHY PIXORA</div>
-          <h2>Focused tools for everyday clarity.</h2>
-          <p>
-            PIXORA apps are designed to make useful routines feel clear, polished and easy to return to.
-          </p>
-        </div>
-
-        <div class="why-grid">
-          <div class="about-card">
-            <h3>Clear purpose</h3>
-            <p>
-              Each app is shaped around one main job, from managing money to tracking business activity or creating with family.
-            </p>
-          </div>
-          <div class="about-card">
-            <h3>Useful at a glance</h3>
-            <p>
-              Dashboards, summaries and progress views help users understand what matters without unnecessary digging.
-            </p>
-          </div>
-          <div class="about-card">
-            <h3>Practical workflows</h3>
-            <p>
-              PIXORA supports real actions: planning spending, recording business activity, saving artwork and continuing puzzle progress.
-            </p>
-          </div>
-          <div class="about-card">
-            <h3>Privacy-conscious</h3>
-            <p>
-              Budget and Track keep core app data local, with backup and app lock options available in the finance apps.
-            </p>
-          </div>
+        <div class="studio-preview-controls" role="group" aria-label="Choose an app preview">
+          <button class="studio-preview-choice studio-theme-budget" type="button" aria-pressed="true" aria-controls="hero-screen" data-preview="budget" data-image="/images/screenshots/2026-12-12/PIXORA-Budget-2.18-29-Plan-Details-web.png" data-alt="Budget plan transactions and money Remaining">Budget</button>
+          <button class="studio-preview-choice studio-theme-track" type="button" aria-pressed="false" aria-controls="hero-screen" data-preview="track" data-image="/images/screenshots/2026-12-12/PIXORA-Track-1.16-17-Cash-Profit-web.png" data-alt="Track Cash Profit for a fictional business">Track</button>
+          <button class="studio-preview-choice studio-theme-play" type="button" aria-pressed="false" aria-controls="hero-screen" data-preview="play" data-image="/images/screenshots/2026-12-12/PIXORA-Play-3.8.2-31-Drawing-Shapes-web.png" data-alt="A colourful drawing made with Shapes in PIXORA Play">Play</button>
         </div>
       </div>
     </section>
+    <section class="studio-wrap studio-products" id="apps" aria-labelledby="apps-title">
+      <h2 id="apps-title">The PIXORA apps</h2>
+      <div class="studio-product-grid">
+        <article class="studio-product-card studio-theme-budget">
+          <div class="studio-product-info"><div class="studio-product-id"><img class="studio-app-icon" src="/images/app-icons/budget-icon.webp" alt="" width="52" height="52"><div class="studio-identity-label">PIXORA Budget<span class="studio-status">In testing</span></div></div><h3>See what’s left.</h3><p>Make room for everyday spending with Available Cash and plans that show money Remaining.</p><div class="studio-product-links"><a class="studio-product-link" href="/budget/">Explore Budget</a></div></div>
+          <div class="studio-card-preview"><figure class="studio-card-screen">
+          <button type="button" class="studio-card-crop studio-zoom" data-screenshot-src="/images/screenshots/2026-12-12/PIXORA-Budget-2.18-29-Home-web.png" data-screenshot-caption="Budget Home with Available Cash and money Remaining" aria-label="Enlarge Budget Home with Available Cash and money Remaining"><span class="studio-phone studio-showcase-phone">
+            <img class="studio-phone-screen" src="/images/screenshots/2026-12-12/PIXORA-Budget-2.18-29-Home-web.png" alt="Budget Home with Available Cash and money Remaining" width="1080" height="2270" loading="lazy">
+          </span></button>
+        </figure></div>
+        </article>
+        <article class="studio-product-card studio-theme-track">
+          <div class="studio-product-info"><div class="studio-product-id"><img class="studio-app-icon" src="/images/app-icons/track-icon.webp" alt="" width="52" height="52"><div class="studio-identity-label">PIXORA Track<span class="studio-status">In testing</span></div></div><h3>Know what the business can spend.</h3><p>See cash, bills and tax together before deciding what comes next.</p><div class="studio-product-links"><a class="studio-product-link" href="/track/">Explore Track</a></div></div>
+          <div class="studio-card-preview"><figure class="studio-card-screen">
+          <button type="button" class="studio-card-crop studio-zoom" data-screenshot-src="/images/screenshots/2026-12-12/PIXORA-Track-1.16-17-Home-web.png" data-screenshot-caption="Track Home with its compact Cash card and Available to spend" aria-label="Enlarge Track Home with its compact Cash card and Available to spend"><span class="studio-phone studio-showcase-phone">
+            <img class="studio-phone-screen" src="/images/screenshots/2026-12-12/PIXORA-Track-1.16-17-Home-web.png" alt="Track Home with its compact Cash card and Available to spend" width="1080" height="2270" loading="lazy">
+          </span></button>
+        </figure></div>
+        </article>
+        <article class="studio-product-card studio-theme-play">
+          <div class="studio-product-info"><div class="studio-product-id"><img class="studio-app-icon" src="/images/app-icons/play-icon.png" alt="" width="52" height="52"><div class="studio-identity-label">PIXORA Play</div></div><h3>Make something colourful.</h3><p>Colour a picture, draw with Shapes or take on a playful puzzle.</p><div class="studio-product-links"><a class="studio-product-link" href="/play/">Explore Play</a><a class="studio-product-link studio-secondary-link" href="https://play.google.com/store/apps/details?id=com.pixora.play">Google Play</a></div></div>
+          <div class="studio-card-preview"><figure class="studio-card-screen">
+          <button type="button" class="studio-card-crop studio-zoom" data-screenshot-src="/images/screenshots/2026-12-12/PIXORA-Play-3.8.2-31-Colouring-web.png" data-screenshot-caption="A finished Colouring picture in PIXORA Play" aria-label="Enlarge A finished Colouring picture in PIXORA Play"><span class="studio-phone studio-showcase-phone">
+            <img class="studio-phone-screen" src="/images/screenshots/2026-12-12/PIXORA-Play-3.8.2-31-Colouring-web.png" alt="A finished Colouring picture in PIXORA Play" width="1080" height="2270" loading="lazy">
+          </span></button>
+        </figure></div>
+        </article>
+      </div>
+    </section>
+    <section class="studio-wrap studio-about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About PIXORA</h2>
+      <p>I’m Craig, the independent developer behind PIXORA. I build apps to help people plan their spending, keep track of small business finances and make time for creative play.</p>
+      <p>You can use any PIXORA app without creating a PIXORA account. <strong>Budget</strong> and <strong>Track</strong> save your financial records on your device. You can export a backup, choose where to keep it and import it back into the same app when you need to restore your records or move to a new device.</p>
+      <p><strong>Play</strong> saves your colouring, drawings and puzzle progress on your device, so you can pick up where you left off.</p>
+    </section>
 
-    <section id="contact" class="contact">
-      <div class="pricing-inner">
-        <div class="pricing-head">
-          <div class="tag">Contact</div>
-          <h2>Get in touch.</h2>
-          <p>
-            Have a question about a PIXORA app, need support, or want to share feedback? Send a message and we will point you in the right direction.
-          </p>
-        </div>
-
+    <section class="studio-wrap studio-support" id="contact">
+      <div>
+        <h2>Talk to PIXORA.</h2>
+        <p>For help with an app, questions or feedback, email the studio.</p>
+      </div>
+      <div class="studio-support-actions">
+        <a class="studio-button studio-button-secondary" href="mailto:hello@pixora.es">Email support</a>
+      <details class="studio-contact-form">
+        <summary class="studio-button studio-button-secondary">Send a message</summary>
         <form class="contact-form-wide contact-form-simple contact-form-centered" method="POST" action="https://formspree.io/f/mdallwyw">
           <input type="hidden" name="_subject" value="New PIXORA Enquiry" />
 
@@ -185,6 +174,7 @@
           <button class="btn-gradient" type="submit">Send message</button>
           <p class="form-foot">For direct enquiries, you can also email <a href="mailto:hello@pixora.es">hello@pixora.es</a>.</p>
         </form>
+      </details>
       </div>
     </section>
   </main>
